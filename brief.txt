@@ -1,0 +1,26 @@
+# Capstone brief
+
+## Question
+Can I predict a runner's marathon finish time from their age, gender and splits up to the halfway point from marathon csv data?
+
+## One row is
+One runner in one race
+
+## Data
+Source: Kaggle "Marathon time Predictions"(MarathonData.csv)
+Rows: 87
+Columns: 10
+Target: MarathonTime
+Dropping: id, Name, Marathon, CATEGORY, Wall21
+
+## Features I expect to matter
+1. km4week because runners who train hard usually finish faster
+2. sp4week because faster average training speed points to a faster race pace
+3. category because finish times different by age and sex
+
+## Useful looks like
+Beating the guess everyone gets the average time(mei hua xia zhuan ye chi) baseline by enough that the predicted time is a usable pacing target, e.g. MAE under ~12 minutes, measured with cross-validation because there are only 87 rows.
+
+## Leakage check
+Every feature above is knowable at prediction time: YES
+(exclude marathon time from x)
