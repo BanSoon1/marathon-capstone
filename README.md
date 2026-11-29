@@ -30,12 +30,12 @@ pip install -r requirements.txt
 | | MAE |
 |---|---|
 | Baseline (guess average) | 18.7 minutes |
-| Linear Regression model | 13.7 minutes |
-| Improvement | 5.0 minutes |
+| Linear Regression model | 4.8 minutes |
+| Improvement | 13.9 minutes |
 
 ## Data
 
 Source: Kaggle "Marathon time Predictions"  
 87 runners, Prague 2017 marathon  
-Features used: `km4week`, `sp4week`, `Category`  
+Features used: `km4week`, `sp4week`, `Category`, `Wall21`, `wall21_double`  
 Target: `MarathonTime`
